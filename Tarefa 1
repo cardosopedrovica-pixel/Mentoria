@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class MediaEscolar {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double[] notas = new double[8];
+
+        for (int i = 0; i < 8; i++) {
+            System.out.print("Nota " + (i + 1) + ": ");
+            notas[i] = sc.nextDouble();
+        }
+
+        double s1 = (notas[0] + notas[1] + notas[2] + notas[3]) / 4;
+        double s2 = (notas[4] + notas[5] + notas[6] + notas[7]) / 4;
+        double media = (s1 + s2) / 2;
+
+        System.out.println("\nRESULTADOS");
+        System.out.println("1º Semestre: " + s1);
+        System.out.println("2º Semestre: " + s2);
+        System.out.println("Média Final: " + media);
+
+        sc.close();
+    }
+}
